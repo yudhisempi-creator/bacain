@@ -28,7 +28,7 @@ class BookController extends Controller
             'year' => 'required|numeric|min:1000|max:' . date('Y'),
             'category' => 'required|string|max:255',
             'description' => 'required|string',
-            'cover' => 'required|image|mimes:jpeg,png,jpg,gif|max:2048',
+            'cover' => 'required|image|mimes:jpeg,png,jpg,gif|max:5120',
         ]);
 
         $data = $request->all();
@@ -59,7 +59,7 @@ class BookController extends Controller
             'year' => 'required|numeric|min:1000|max:' . date('Y'),
             'category' => 'required|string|max:255',
             'description' => 'required|string',
-            'cover' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',
+            'cover' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:5120',
         ]);
 
         $data = $request->all();
